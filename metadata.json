@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GeoGuide - Maps Chatbot",
+  "description": "An interactive chatbot powered by Gemini Maps Grounding. Ask about nearby restaurants, landmarks, or route info and get real-time location data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
